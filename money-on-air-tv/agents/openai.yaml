@@ -1,0 +1,4 @@
+interface:
+  display_name: "Money On Air TV"
+  short_description: "Direct animated business stories and perform MO"
+  default_prompt: "Use $money-on-air-tv to stage a new business story with MO and plan a voice-timed preview."

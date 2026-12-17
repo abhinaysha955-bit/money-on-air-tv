@@ -1,0 +1,43 @@
+{
+ "title": "The 30-Second Receipt | Money On Air TV V5",
+ "cost": {"sale": 100, "min": 110, "max": 115, "label": "One franchisee’s estimate"},
+ "story": {
+  "headline": ["THE 30-SECOND RECEIPT", "WHO PAYS FOR LATE?"],
+  "sign": ["DOMINO'S PIZZA", "30 MIN OR FREE"],
+  "alternatives": ["KEEP THE PIZZA", "LOSE THE CLOCK", "PAY THE BILL"],
+  "brand": "DOMINO'S",
+  "promise": "30 MINUTES OR IT'S FREE",
+  "award": "78000000",
+  "name": "JEAN KINDER"
+ },
+ "shots": [
+  {"action": "open_clock", "on": "What if", "speaker": "B",
+   "sync": {"hook": "ticking clock"}},
+  {"action": "promise", "on": "In 1979", "speaker": "B",
+   "sync": {"p_year": "1979", "p_offer": "thirty minutes", "p_free": "free"}},
+  {"action": "phone_rush", "on": "Every phone", "speaker": "B",
+   "sync": {"ph_ring": "phone", "ph_race": "race", "ph_love": "loved"}},
+  {"action": "late_free", "on": "A free", "speaker": "B",
+   "sync": {"lf_free": "free", "lf_coupon": "coupon", "lf_pour": "poured"}},
+  {"action": "driver_bet", "on": "But a", "speaker": "B",
+   "sync": {"db_bill": "bill", "db_driver": "driver", "db_carry": "carrying"}},
+  {"action": "skeptic", "on": "Wait", "speaker": "C",
+   "sync": {"sk_late": "late", "sk_who": "who"}},
+  {"action": "race_start", "on": "The store", "speaker": "B",
+   "sync": {"rs_store": "store", "rs_go": "driver", "rs_beat": "beat", "rs_clock": "clock"}},
+  {"action": "red_light", "on": "One red", "speaker": "B",
+   "sync": {"rl_red": "red", "rl_decide": "decide"}},
+  {"action": "crash", "on": "In 1989", "speaker": "B",
+   "sync": {"cr_run": "ran", "cr_hit": "hit", "cr_name": "Jean"}},
+  {"action": "verdict", "on": "In December", "speaker": "B",
+   "sync": {"vd_year": "1993", "vd_jury": "jury", "vd_pay": "pay", "vd_sum": "seventy-nine"}},
+  {"action": "receipt_stamp", "on": "That was", "speaker": "B",
+   "sync": {"st_receipt": "receipt", "st_stamp": "promise"}},
+  {"action": "dropped", "on": "A week", "speaker": "B",
+   "sync": {"dp_week": "week", "dp_end": "ended", "dp_reckless": "reckless"}},
+  {"action": "whats_left", "on": "It kept", "speaker": "B",
+   "sync": {"wl_pizza": "pizza", "wl_lost": "lost"}},
+  {"action": "closing", "on": "A promise", "speaker": "B",
+   "sync": {"cl_promise": "promise", "cl_paid": "paid"}}
+ ]
+}

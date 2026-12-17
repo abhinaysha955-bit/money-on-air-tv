@@ -1,0 +1,155 @@
+{
+  "title": "The Dollar Burger | Money On Air TV V5",
+  "cost": {
+    "sale": 100,
+    "min": 110,
+    "max": 115,
+    "label": "One franchisee’s estimate"
+  },
+  "story": {
+    "restaurant": "BURGER KING",
+    "product": "DOUBLE CHEESEBURGER",
+    "paper": "The Lunch Edition",
+    "date": "2009",
+    "headline": [
+      "The dollar",
+      "burger"
+    ],
+    "alternatives": [
+      "Just the burger?",
+      "A whole meal?",
+      "Lunchtime"
+    ],
+    "sign": [
+      "DOUBLE",
+      "CHEESEBURGER"
+    ],
+    "noon": "12 PM"
+  },
+  "shots": [
+    {
+      "action": "empty_till",
+      "on": "What if",
+      "sync": {
+        "sell": "selling",
+        "third": "burgers",
+        "loss": "poorer",
+        "reaction": "sounds"
+      },
+      "speaker": "B"
+    },
+    {
+      "action": "enter_newspaper",
+      "on": "Well back",
+      "sync": {
+        "date": "two"
+      }
+    },
+    {
+      "action": "stop_at_sign",
+      "on": "Burger King introduced",
+      "sync": {
+        "offer": "deal"
+      }
+    },
+    {
+      "action": "stack_burger",
+      "on": "Two beef",
+      "sync": {
+        "first": "beef",
+        "second": "patties",
+        "cheese": "cheese",
+        "lid": "all",
+        "price": "one"
+      }
+    },
+    {
+      "action": "read_receipt",
+      "on": "But behind",
+      "sync": {
+        "counter": "counter",
+        "surprise": "problem",
+        "release": "franchisee"
+      }
+    },
+    {
+      "action": "compare_cost",
+      "on": "estimated the",
+      "sync": {
+        "start": "estimated",
+        "cost": "full",
+        "minimum": "ten",
+        "maximum": "fifteen"
+      }
+    },
+    {
+      "action": "fan_receipts",
+      "on": "Wait so",
+      "sync": {
+        "question": "wait",
+        "fan": "every",
+        "money": "money"
+      },
+      "speaker": "C"
+    },
+    {
+      "action": "extract_coin",
+      "on": "On that estimate",
+      "sync": {
+        "gap": "least",
+        "coin": "dime",
+        "short": "short"
+      }
+    },
+    {
+      "action": "reveal_meal",
+      "on": "Whether",
+      "sync": {
+        "loss": "money",
+        "tray": "order"
+      }
+    },
+    {
+      "action": "strike_gavel",
+      "on": "The owners",
+      "sync": {
+        "photo": "owners",
+        "brand": "burger",
+        "strike": "court"
+      }
+    },
+    {
+      "action": "speak_title",
+      "on": "So why",
+      "line": "So why run the deal?"
+    },
+    {
+      "action": "choose_photos",
+      "on": "It depends",
+      "sync": {
+        "compare": "ordered"
+      }
+    },
+    {
+      "action": "drive_and_imagine",
+      "on": "Imagine",
+      "sync": {
+        "clock": "lunchtime",
+        "drive": "driving",
+        "sandwich": "sandwich",
+        "fridge": "fridge"
+      }
+    },
+    {
+      "action": "follow_turn",
+      "on": "you spot",
+      "sync": {
+        "see": "spot",
+        "sign": "sign",
+        "product": "double",
+        "price": "a dollar",
+        "steer": "turn"
+      }
+    }
+  ]
+}

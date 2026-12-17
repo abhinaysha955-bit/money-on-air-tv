@@ -1,0 +1,317 @@
+{
+  "beats": {
+    "sale": 1.1832,
+    "third": 1.7932,
+    "poor": 3.8062,
+    "year": 8.8532,
+    "bk": 10.0672,
+    "deal": 11.2012,
+    "danger": 22.0132,
+    "estimate": 24.1612,
+    "low": 26.2932,
+    "high": 27.2432,
+    "wait": 28.3354,
+    "every": 29.5354,
+    "dime": 34.4095,
+    "order": 37.8385,
+    "why": 43.2055,
+    "lunch": 48.8088,
+    "fridge": 52.2658,
+    "double": 55.0428,
+    "dollar": 56.5688
+  },
+  "protected": [
+    [
+      1.1,
+      2.42
+    ],
+    [
+      2.52,
+      4.84
+    ],
+    [
+      6.85,
+      7.65
+    ],
+    [
+      10.6,
+      13.3
+    ],
+    [
+      13.45,
+      20.9
+    ],
+    [
+      21,
+      24.1
+    ],
+    [
+      24.15,
+      27.6
+    ],
+    [
+      29.53,
+      30.74
+    ],
+    [
+      31.69,
+      36.18
+    ],
+    [
+      37.2,
+      38.8
+    ],
+    [
+      39.24,
+      42.22
+    ],
+    [
+      42.8,
+      48.4
+    ],
+    [
+      50.95,
+      52.9
+    ],
+    [
+      53.55,
+      59.98
+    ]
+  ],
+  "actions": {
+    "empty_till": {
+      "draw": "till",
+      "range": [
+        0,
+        6.91
+      ],
+      "lead": 0.0712,
+      "entry": [
+        "cut",
+        0
+      ],
+      "markers": {
+        "sell": 1.1832,
+        "third": 1.7932,
+        "loss": 3.8062,
+        "reaction": 5.7702
+      }
+    },
+    "enter_newspaper": {
+      "draw": "newspaper",
+      "range": [
+        6.91,
+        10.06
+      ],
+      "lead": 0.1472,
+      "entry": [
+        "flash",
+        0.25
+      ],
+      "markers": {
+        "date": 8.8532
+      }
+    },
+    "stop_at_sign": {
+      "draw": "exterior",
+      "range": [
+        10.06,
+        13.45
+      ],
+      "lead": 0.0072,
+      "entry": [
+        "cut",
+        0
+      ],
+      "markers": {
+        "offer": 11.2012
+      }
+    },
+    "stack_burger": {
+      "draw": "offer",
+      "range": [
+        13.45,
+        20.35
+      ],
+      "lead": 0.4032,
+      "entry": [
+        "whip",
+        0.32
+      ],
+      "markers": {
+        "first": 14.5612,
+        "second": 14.8172,
+        "cheese": 15.9532,
+        "lid": 16.8932,
+        "price": 18.7332
+      }
+    },
+    "read_receipt": {
+      "draw": "problem",
+      "range": [
+        20.35,
+        24.08
+      ],
+      "lead": 0.2232,
+      "entry": [
+        "whip",
+        0.4
+      ],
+      "markers": {
+        "counter": 21.1332,
+        "surprise": 22.0132,
+        "release": 23.4572
+      }
+    },
+    "compare_cost": {
+      "draw": "ledger",
+      "range": [
+        24.08,
+        28.23
+      ],
+      "lead": 0.0812,
+      "entry": [
+        "cut",
+        0
+      ],
+      "markers": {
+        "start": 24.1612,
+        "cost": 24.7852,
+        "minimum": 26.2932,
+        "maximum": 27.2432
+      }
+    },
+    "fan_receipts": {
+      "draw": "ask",
+      "range": [
+        28.23,
+        31.73
+      ],
+      "lead": 0.1054,
+      "entry": [
+        "cut",
+        0
+      ],
+      "markers": {
+        "question": 28.3354,
+        "fan": 29.5354,
+        "money": 31.3484
+      }
+    },
+    "extract_coin": {
+      "draw": "ledger",
+      "range": [
+        31.73,
+        35.84
+      ],
+      "lead": 0.2845,
+      "entry": [
+        "whip",
+        0.4
+      ],
+      "markers": {
+        "gap": 33.9985,
+        "coin": 34.4095,
+        "short": 34.7455
+      }
+    },
+    "reveal_meal": {
+      "draw": "order",
+      "range": [
+        35.84,
+        39.32
+      ],
+      "lead": 0.0705,
+      "entry": [
+        "cut",
+        0
+      ],
+      "markers": {
+        "loss": 37.3455,
+        "tray": 37.8385
+      }
+    },
+    "strike_gavel": {
+      "draw": "court",
+      "range": [
+        39.32,
+        42.83
+      ],
+      "lead": 0.2455,
+      "entry": [
+        "page",
+        0.52
+      ],
+      "markers": {
+        "photo": 40.1625,
+        "brand": 40.7115,
+        "strike": 41.4525
+      }
+    },
+    "speak_title": {
+      "draw": "chapter",
+      "range": [
+        42.83,
+        44.84
+      ],
+      "lead": -0.5375,
+      "entry": [
+        "cut",
+        0
+      ],
+      "markers": {}
+    },
+    "choose_photos": {
+      "draw": "choice",
+      "range": [
+        44.84,
+        48.02
+      ],
+      "lead": 0.1078,
+      "entry": [
+        "cut",
+        0
+      ],
+      "markers": {
+        "compare": 46.1608
+      }
+    },
+    "drive_and_imagine": {
+      "draw": "drive",
+      "range": [
+        48.02,
+        53.65
+      ],
+      "lead": 0.4488,
+      "entry": [
+        "cut",
+        0
+      ],
+      "markers": {
+        "clock": 48.8088,
+        "drive": 50.0888,
+        "sandwich": 51.2128,
+        "fridge": 52.2658
+      }
+    },
+    "follow_turn": {
+      "draw": "signpost",
+      "range": [
+        53.65,
+        60
+      ],
+      "lead": 0.2788,
+      "entry": [
+        "whip",
+        0.42
+      ],
+      "markers": {
+        "see": 54.0968,
+        "sign": 54.4328,
+        "product": 55.0428,
+        "price": 56.5688,
+        "steer": 58.5128
+      }
+    }
+  }
+}

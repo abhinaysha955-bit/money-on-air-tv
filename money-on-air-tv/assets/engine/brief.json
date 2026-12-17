@@ -1,0 +1,18 @@
+{
+ "title": "The dollar decision",
+ "beats": [
+  {"on":"What if","scene":"host","set":"in","hits":[["burgers","burger"],["poorer","down"]]},
+  {"on":"Well back","scene":"evidence","title":"The offer","hits":[["two thousand","2009"],["Burger King","Burger King"],["deal","A new deal"]]},
+  {"on":"Two beef","scene":"product","transition":"whip","hits":[["beef","burger"],["cheese","double"],["one dollar","$1"]]},
+  {"on":"But behind","scene":"host","mood":"worried","hits":[["problem","down"]]},
+  {"on":"One franchisee","scene":"chart","title":"One franchisee’s estimate","unit":"$","bars":[["full cost","Sale price",1],["ten","Low cost",1.10],["fifteen","High cost",1.15]]},
+  {"on":"Wait so","scene":"host","mood":"skeptical","hits":[["every sale","bill"],["money","down"]]},
+  {"on":"On that estimate","scene":"product","hits":[["On that","burger"],["dime","10¢ short"]]},
+  {"on":"Whether the","scene":"host","mood":"curious","set":"out","hits":[["your order","burger"]]},
+  {"on":"The owners","scene":"evidence","title":"Case file","hits":[["owners","The owners"],["Burger King","Burger King"],["court","To court"]]},
+  {"on":"So why","scene":"chapter"},
+  {"on":"It depends","scene":"host","mood":"curious","set":"out","hits":[["ordered","burger"]]},
+  {"on":"Imagine","scene":"drive","hits":[["lunchtime","clock"],["fridge","At home"]]},
+  {"on":"Then you spot","scene":"product","set":"out","transition":"whip","hits":[["double","double"],["A dollar","$1"],["turn","Turn in"]]}
+ ]
+}

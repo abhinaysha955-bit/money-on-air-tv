@@ -1,0 +1,289 @@
+[
+ {
+  "second": 0.62,
+  "description": "Timer appear",
+  "gain": 0.9,
+  "frame": 19,
+  "action": "open_clock"
+ },
+ {
+  "second": 3.02,
+  "description": "Timer appear",
+  "gain": 0.7,
+  "frame": 91,
+  "action": "open_clock"
+ },
+ {
+  "second": 4.3,
+  "description": "Badge drop",
+  "gain": 1.0,
+  "frame": 129,
+  "action": "promise"
+ },
+ {
+  "second": 7.55,
+  "description": "Banner unfurl",
+  "gain": 0.9,
+  "frame": 226,
+  "action": "promise"
+ },
+ {
+  "second": 9.051775,
+  "description": "Banner sparkle",
+  "gain": 0.8,
+  "frame": 272,
+  "action": "promise"
+ },
+ {
+  "second": 9.110652,
+  "description": "Car arrive",
+  "gain": 1.0,
+  "frame": 273,
+  "action": "promise"
+ },
+ {
+  "second": 9.96,
+  "description": "Phone ring",
+  "gain": 1.0,
+  "frame": 299,
+  "action": "phone_rush"
+ },
+ {
+  "second": 11.08,
+  "description": "Order ticket",
+  "gain": 0.9,
+  "frame": 332,
+  "action": "phone_rush"
+ },
+ {
+  "second": 12.14,
+  "description": "Heart pop",
+  "gain": 0.9,
+  "frame": 364,
+  "action": "phone_rush"
+ },
+ {
+  "second": 13.05,
+  "description": "Free stamp",
+  "gain": 1.0,
+  "frame": 392,
+  "action": "late_free"
+ },
+ {
+  "second": 14.15,
+  "description": "Coupon dim",
+  "gain": 0.8,
+  "frame": 424,
+  "action": "late_free"
+ },
+ {
+  "second": 15.280404,
+  "description": "Order ticket",
+  "gain": 0.8,
+  "frame": 458,
+  "action": "late_free"
+ },
+ {
+  "second": 15.606865,
+  "description": "Order ticket",
+  "gain": 0.7,
+  "frame": 468,
+  "action": "late_free"
+ },
+ {
+  "second": 15.912923,
+  "description": "Order ticket",
+  "gain": 0.6,
+  "frame": 477,
+  "action": "late_free"
+ },
+ {
+  "second": 17.55,
+  "description": "Bill drop",
+  "gain": 1.1,
+  "frame": 526,
+  "action": "driver_bet"
+ },
+ {
+  "second": 19.9256,
+  "description": "Bill sag",
+  "gain": 0.8,
+  "frame": 598,
+  "action": "driver_bet"
+ },
+ {
+  "second": 22.42,
+  "description": "Box slide",
+  "gain": 0.9,
+  "frame": 673,
+  "action": "skeptic"
+ },
+ {
+  "second": 22.862353,
+  "description": "Question pop",
+  "gain": 1.0,
+  "frame": 686,
+  "action": "skeptic"
+ },
+ {
+  "second": 24.6,
+  "description": "Car arrive",
+  "gain": 0.9,
+  "frame": 738,
+  "action": "race_start"
+ },
+ {
+  "second": 25.78,
+  "description": "Car arrive",
+  "gain": 0.8,
+  "frame": 773,
+  "action": "race_start"
+ },
+ {
+  "second": 27.619959,
+  "description": "Timer appear",
+  "gain": 0.7,
+  "frame": 829,
+  "action": "race_start"
+ },
+ {
+  "second": 27.3,
+  "description": "Car arrive",
+  "gain": 0.6,
+  "frame": 819,
+  "action": "race_start"
+ },
+ {
+  "second": 28.54,
+  "description": "Light change",
+  "gain": 1.1,
+  "frame": 856,
+  "action": "red_light"
+ },
+ {
+  "second": 29.121813,
+  "description": "Light change",
+  "gain": 0.8,
+  "frame": 874,
+  "action": "red_light"
+ },
+ {
+  "second": 32.92,
+  "description": "Car arrive",
+  "gain": 1.0,
+  "frame": 988,
+  "action": "crash"
+ },
+ {
+  "second": 35.06,
+  "description": "Crash impact",
+  "gain": 1.3,
+  "frame": 1052,
+  "action": "crash"
+ },
+ {
+  "second": 35.321262,
+  "description": "Name badge",
+  "gain": 0.9,
+  "frame": 1060,
+  "action": "crash"
+ },
+ {
+  "second": 36.98,
+  "description": "Paper drop",
+  "gain": 0.9,
+  "frame": 1109,
+  "action": "verdict"
+ },
+ {
+  "second": 38.94,
+  "description": "Jury stamp",
+  "gain": 1.0,
+  "frame": 1168,
+  "action": "verdict"
+ },
+ {
+  "second": 40.62,
+  "description": "Gavel strike",
+  "gain": 1.2,
+  "frame": 1219,
+  "action": "verdict"
+ },
+ {
+  "second": 41.180179,
+  "description": "Sum stamp",
+  "gain": 1.2,
+  "frame": 1235,
+  "action": "verdict"
+ },
+ {
+  "second": 44.24,
+  "description": "Paper drop",
+  "gain": 0.9,
+  "frame": 1327,
+  "action": "receipt_stamp"
+ },
+ {
+  "second": 45.4413,
+  "description": "Stamp press",
+  "gain": 1.3,
+  "frame": 1363,
+  "action": "receipt_stamp"
+ },
+ {
+  "second": 46.5,
+  "description": "Badge nail",
+  "gain": 0.8,
+  "frame": 1395,
+  "action": "dropped"
+ },
+ {
+  "second": 47.84,
+  "description": "Paper tear",
+  "gain": 1.1,
+  "frame": 1435,
+  "action": "dropped"
+ },
+ {
+  "second": 51.660293,
+  "description": "Headline pop",
+  "gain": 0.8,
+  "frame": 1550,
+  "action": "dropped"
+ },
+ {
+  "second": 53.02,
+  "description": "Free stamp",
+  "gain": 0.9,
+  "frame": 1591,
+  "action": "whats_left"
+ },
+ {
+  "second": 53.659975,
+  "description": "Timer fade",
+  "gain": 0.8,
+  "frame": 1610,
+  "action": "whats_left"
+ },
+ {
+  "second": 54.86,
+  "description": "Chapter card",
+  "gain": 0.7,
+  "frame": 1646,
+  "action": "closing"
+ },
+ {
+  "second": 56.74,
+  "description": "Gavel strike",
+  "gain": 0.9,
+  "frame": 1702,
+  "action": "closing"
+ },
+ {
+  "second": 57.4,
+  "description": "Return to scale",
+  "gain": 0.6,
+  "frame": 1722,
+  "action": "closing"
+ }
+]

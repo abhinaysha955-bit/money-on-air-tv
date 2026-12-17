@@ -1,0 +1,112 @@
+{
+  "title": "The 30-Second Receipt | Money On Air TV V5",
+  "voices": {
+    "B": "pNInz6obpgDQGcFmaJgB",
+    "C": "cgSgspJ2msm6clMCkdW9"
+  },
+  "voiceSettings": {
+    "B": {"stability": 0.42, "similarity_boost": 0.78, "style": 0.32, "use_speaker_boost": true},
+    "C": {"stability": 0.38, "similarity_boost": 0.78, "style": 0.45, "use_speaker_boost": true}
+  },
+  "model": "eleven_multilingual_v2",
+  "shots": [
+    {
+      "action": "open_clock",
+      "speaker": "B",
+      "on": "What if",
+      "line": "What if the best promise in pizza history was a ticking clock?",
+      "sync": {"hook": "ticking clock"}
+    },
+    {
+      "action": "promise",
+      "speaker": "B",
+      "on": "In 1979",
+      "line": "In 1979, Domino's offered a simple deal: thirty minutes, or it's free.",
+      "sync": {"year": "1979", "offer": "thirty minutes", "free": "free"}
+    },
+    {
+      "action": "phone_rush",
+      "speaker": "B",
+      "on": "Every phone",
+      "line": "Every phone call became a race, and customers loved it.",
+      "sync": {"ring": "phone", "race": "race", "love": "loved"}
+    },
+    {
+      "action": "late_free",
+      "speaker": "B",
+      "on": "A free",
+      "line": "A free pizza beat any coupon, so orders poured in.",
+      "sync": {"free": "free", "coupon": "coupon", "pour": "poured"}
+    },
+    {
+      "action": "driver_bet",
+      "speaker": "B",
+      "on": "But a",
+      "line": "But a guarantee is a bill someone pays. And the driver was carrying it.",
+      "sync": {"bill": "bill", "driver": "driver", "carry": "carrying"}
+    },
+    {
+      "action": "skeptic",
+      "speaker": "C",
+      "on": "Wait",
+      "line": "Wait, if the pizza shows up late, who actually pays?",
+      "sync": {"late": "late", "who": "who"}
+    },
+    {
+      "action": "race_start",
+      "speaker": "B",
+      "on": "The store",
+      "line": "The store does. Every driver had thirty minutes to beat the clock.",
+      "sync": {"store": "store", "go": "driver", "beat": "beat", "clock": "clock"}
+    },
+    {
+      "action": "red_light",
+      "speaker": "B",
+      "on": "One red",
+      "line": "One red light could decide everything.",
+      "sync": {"red": "red", "decide": "decide"}
+    },
+    {
+      "action": "crash",
+      "speaker": "B",
+      "on": "In 1989",
+      "line": "In 1989, a Domino's driver ran a red light in St. Louis and hit Jean Kinder.",
+      "sync": {"run": "ran", "hit": "hit", "name": "Jean"}
+    },
+    {
+      "action": "verdict",
+      "speaker": "B",
+      "on": "In December",
+      "line": "In December 1993, a jury ordered Domino's to pay nearly seventy-nine million dollars.",
+      "sync": {"year": "1993", "jury": "jury", "pay": "pay", "sum": "seventy-nine"}
+    },
+    {
+      "action": "receipt_stamp",
+      "speaker": "B",
+      "on": "That was",
+      "line": "That was the real receipt for the thirty-minute promise.",
+      "sync": {"receipt": "receipt", "stamp": "promise"}
+    },
+    {
+      "action": "dropped",
+      "speaker": "B",
+      "on": "A week",
+      "line": "A week later, Domino's ended the guarantee, saying the public believed its drivers were reckless.",
+      "sync": {"week": "week", "end": "ended", "reckless": "reckless"}
+    },
+    {
+      "action": "whats_left",
+      "speaker": "B",
+      "on": "It kept",
+      "line": "It kept the pizza. It lost the clock.",
+      "sync": {"pizza": "pizza", "lost": "lost"}
+    },
+    {
+      "action": "closing",
+      "speaker": "B",
+      "on": "A promise",
+      "line": "A promise that sells time still has to be paid.",
+      "sync": {"promise": "promise", "paid": "paid"}
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "voice_start": 0,
+  "voice_end": 59.3,
+  "chapter": "burger",
+  "components": {
+    "offer": [
+      13,
+      20.9
+    ],
+    "court": [
+      39,
+      43
+    ]
+  },
+  "label": "The Dollar Burger | Money On Air TV"
+}

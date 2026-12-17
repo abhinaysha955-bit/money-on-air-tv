@@ -1,0 +1,1976 @@
+[
+  {
+    "second": 0.061,
+    "frame": 2,
+    "description": "Till key",
+    "file": "cash register-584168.mp3",
+    "peak": 0.091,
+    "pan": -0.12,
+    "speed": 0.96,
+    "source_in": 1.496,
+    "duration": 0.29,
+    "contact": 1.551,
+    "low_high_hz": [
+      90,
+      5400
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 0.0037,
+    "audible_to": 0.3058
+  },
+  {
+    "second": 0.178,
+    "frame": 5,
+    "description": "Receipt feed",
+    "file": "receipt printer-316962.mp3",
+    "peak": 0.081,
+    "pan": -0.14,
+    "speed": 1.08,
+    "source_in": 0.108,
+    "duration": 0.85,
+    "contact": 0.256,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 0.041,
+    "audible_to": 0.828
+  },
+  {
+    "second": 0.897,
+    "frame": 27,
+    "description": "Slip released",
+    "file": "paper tear-140461.mp3",
+    "peak": 0.07,
+    "pan": -0.14,
+    "speed": 1.13,
+    "source_in": 0.059,
+    "duration": 0.25,
+    "contact": 0.122,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 0.8413,
+    "audible_to": 1.0625
+  },
+  {
+    "second": 1.18,
+    "frame": 35,
+    "description": "Burger delivered",
+    "file": "cash register-584168.mp3",
+    "peak": 0.117,
+    "pan": -0.21,
+    "speed": 0.79,
+    "source_in": 4.302,
+    "duration": 0.31,
+    "contact": 4.371,
+    "low_high_hz": [
+      68,
+      1410
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 1.0927,
+    "audible_to": 1.4851
+  },
+  {
+    "second": 1.194,
+    "frame": 36,
+    "description": "Wrapper friction",
+    "file": "page turn-397549.mp3",
+    "peak": 0.044460000000000006,
+    "pan": -0.21,
+    "speed": 0.8769000000000001,
+    "source_in": 0.005,
+    "duration": 0.23,
+    "contact": 0.071,
+    "low_high_hz": [
+      510,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 1.1187,
+    "audible_to": 1.3801
+  },
+  {
+    "second": 1.55,
+    "frame": 46,
+    "description": "Burger delivered",
+    "file": "cash register-584168.mp3",
+    "peak": 0.12400000000000001,
+    "pan": 0.0,
+    "speed": 0.92,
+    "source_in": 4.302,
+    "duration": 0.31,
+    "contact": 4.371,
+    "low_high_hz": [
+      68,
+      1410
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 1.475,
+    "audible_to": 1.812
+  },
+  {
+    "second": 1.564,
+    "frame": 47,
+    "description": "Wrapper friction",
+    "file": "page turn-397549.mp3",
+    "peak": 0.04712,
+    "pan": 0.0,
+    "speed": 1.0212,
+    "source_in": 0.005,
+    "duration": 0.23,
+    "contact": 0.071,
+    "low_high_hz": [
+      510,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 1.4994,
+    "audible_to": 1.7249
+  },
+  {
+    "second": 1.98,
+    "frame": 59,
+    "description": "Burger delivered",
+    "file": "cash register-584168.mp3",
+    "peak": 0.131,
+    "pan": 0.21,
+    "speed": 1.05,
+    "source_in": 4.302,
+    "duration": 0.31,
+    "contact": 4.371,
+    "low_high_hz": [
+      68,
+      1410
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 1.9143,
+    "audible_to": 2.2095
+  },
+  {
+    "second": 1.994,
+    "frame": 60,
+    "description": "Wrapper friction",
+    "file": "page turn-397549.mp3",
+    "peak": 0.049780000000000005,
+    "pan": 0.21,
+    "speed": 1.1655000000000002,
+    "source_in": 0.005,
+    "duration": 0.23,
+    "contact": 0.071,
+    "low_high_hz": [
+      510,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 1.9374,
+    "audible_to": 2.134
+  },
+  {
+    "second": 2.6,
+    "frame": 78,
+    "description": "Drawer",
+    "file": "cash register-584168.mp3",
+    "peak": 0.127,
+    "pan": 0,
+    "speed": 0.89,
+    "source_in": 10.56,
+    "duration": 1.59,
+    "contact": 10.802,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 2.3281,
+    "audible_to": 4.1146
+  },
+  {
+    "second": 3.803,
+    "frame": 114,
+    "description": "Dime contact",
+    "file": "coin drop-343462.mp3",
+    "peak": 0.097,
+    "pan": -0.15,
+    "speed": 1.06,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.026,
+    "reverse": false,
+    "audible_from": 3.7832,
+    "audible_to": 3.9382
+  },
+  {
+    "second": 3.906,
+    "frame": 117,
+    "description": "Coin tumble",
+    "file": "coin drop-324760.mp3",
+    "peak": 0.102,
+    "pan": [
+      -0.15,
+      0.2
+    ],
+    "speed": 1.22,
+    "source_in": 0,
+    "duration": 0.55,
+    "contact": 0.012,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.13,
+    "reverse": false,
+    "audible_from": 3.8962,
+    "audible_to": 4.347
+  },
+  {
+    "second": 4.226,
+    "frame": 127,
+    "description": "Dime contact",
+    "file": "coin drop-343462.mp3",
+    "peak": 0.067,
+    "pan": 0.08,
+    "speed": 0.92,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.026,
+    "reverse": false,
+    "audible_from": 4.2032,
+    "audible_to": 4.3818
+  },
+  {
+    "second": 4.48,
+    "frame": 134,
+    "description": "Dime contact",
+    "file": "coin drop-343462.mp3",
+    "peak": 0.124,
+    "pan": 0.13,
+    "speed": 0.88,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.026,
+    "reverse": false,
+    "audible_from": 4.4561,
+    "audible_to": 4.6429
+  },
+  {
+    "second": 5.689,
+    "frame": 171,
+    "description": "Reaction accent",
+    "file": "select.mp3",
+    "peak": 0.054,
+    "pan": 0,
+    "speed": 0.82,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.075,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 5.5975,
+    "audible_to": 5.9556
+  },
+  {
+    "second": 6.942,
+    "frame": 208,
+    "description": "Change to newsprint",
+    "file": "swipe.mp3",
+    "peak": 0.10577999999999999,
+    "pan": [
+      0.11,
+      -0.19
+    ],
+    "speed": 0.87,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 6.9179,
+    "audible_to": 7.3019
+  },
+  {
+    "second": 6.95,
+    "frame": 208,
+    "description": "Newspaper opens",
+    "file": "page turn-136778.mp3",
+    "peak": 0.086,
+    "pan": -0.12,
+    "speed": 1.13,
+    "source_in": 0.565,
+    "duration": 0.754,
+    "contact": 0.935,
+    "low_high_hz": [
+      235,
+      9130
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 6.6226,
+    "audible_to": 7.2898
+  },
+  {
+    "second": 8.85,
+    "frame": 266,
+    "description": "Date stamp",
+    "file": "cash register-584168.mp3",
+    "peak": 0.136,
+    "pan": 0.04,
+    "speed": 0.86,
+    "source_in": 4.302,
+    "duration": 0.31,
+    "contact": 4.371,
+    "low_high_hz": [
+      68,
+      1410
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 8.7698,
+    "audible_to": 9.1303
+  },
+  {
+    "second": 8.853,
+    "frame": 266,
+    "description": "Date accent",
+    "file": "snap.mp3",
+    "peak": 0.072,
+    "pan": 0.04,
+    "speed": 0.84,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 8.853,
+    "audible_to": 9.0854
+  },
+  {
+    "second": 8.863999999999999,
+    "frame": 266,
+    "description": "Wrapper friction",
+    "file": "page turn-397549.mp3",
+    "peak": 0.051680000000000004,
+    "pan": 0.04,
+    "speed": 0.9546000000000001,
+    "source_in": 0.005,
+    "duration": 0.23,
+    "contact": 0.071,
+    "low_high_hz": [
+      510,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 8.7949,
+    "audible_to": 9.037
+  },
+  {
+    "second": 9.68,
+    "frame": 290,
+    "description": "Enter photo",
+    "file": "swipe.mp3",
+    "peak": 0.13283999999999999,
+    "pan": [
+      -0.11,
+      0.1
+    ],
+    "speed": 0.66,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 9.6482,
+    "audible_to": 10.1544
+  },
+  {
+    "second": 11.15,
+    "frame": 334,
+    "description": "Sign raised",
+    "file": "page turn-397549.mp3",
+    "peak": 0.093,
+    "pan": 0.21,
+    "speed": 1.03,
+    "source_in": 0.06,
+    "duration": 0.442,
+    "contact": 0.27,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 10.9461,
+    "audible_to": 11.3753
+  },
+  {
+    "second": 11.238,
+    "frame": 337,
+    "description": "Sign catches",
+    "file": "cash register-584168.mp3",
+    "peak": 0.053,
+    "pan": 0.24,
+    "speed": 0.91,
+    "source_in": 1.496,
+    "duration": 0.29,
+    "contact": 1.551,
+    "low_high_hz": [
+      90,
+      5400
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 11.1776,
+    "audible_to": 11.4962
+  },
+  {
+    "second": 11.87,
+    "frame": 356,
+    "description": "Passing engine",
+    "file": "car pass-171447.mp3",
+    "peak": 0.096,
+    "pan": [
+      -0.36,
+      0.04
+    ],
+    "speed": 1.02,
+    "source_in": 0.16,
+    "duration": 2.26,
+    "contact": 1.55,
+    "low_high_hz": [
+      62,
+      4900
+    ],
+    "fade_in": 0.17,
+    "fade_out": 0.27,
+    "reverse": false,
+    "audible_from": 10.5073,
+    "audible_to": 12.7229
+  },
+  {
+    "second": 12.5,
+    "frame": 375,
+    "description": "Friction accent on stop",
+    "file": "paper tear-450045.mp3",
+    "peak": 0.065,
+    "pan": -0.06,
+    "speed": 0.71,
+    "source_in": 0.025,
+    "duration": 0.465,
+    "contact": 0.206,
+    "low_high_hz": [
+      350,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 12.2451,
+    "audible_to": 12.9
+  },
+  {
+    "second": 13.573,
+    "frame": 407,
+    "description": "Cut to tray",
+    "file": "swipe.mp3",
+    "peak": 0.11808,
+    "pan": [
+      0.16,
+      -0.13
+    ],
+    "speed": 0.74,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 13.5446,
+    "audible_to": 13.9961
+  },
+  {
+    "second": 14.41,
+    "frame": 432,
+    "description": "Bottom patty lands",
+    "file": "cash register-584168.mp3",
+    "peak": 0.147,
+    "pan": -0.044,
+    "speed": 0.73,
+    "source_in": 4.302,
+    "duration": 0.31,
+    "contact": 4.371,
+    "low_high_hz": [
+      68,
+      1410
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 14.3155,
+    "audible_to": 14.7401
+  },
+  {
+    "second": 14.424,
+    "frame": 433,
+    "description": "Wrapper friction",
+    "file": "page turn-397549.mp3",
+    "peak": 0.05586,
+    "pan": -0.044,
+    "speed": 0.8103,
+    "source_in": 0.005,
+    "duration": 0.23,
+    "contact": 0.071,
+    "low_high_hz": [
+      510,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 14.3425,
+    "audible_to": 14.6265
+  },
+  {
+    "second": 14.45,
+    "frame": 434,
+    "description": "Grill",
+    "file": "grill sizzle-27741.mp3",
+    "peak": 0.061,
+    "pan": [
+      0.07,
+      -0.04
+    ],
+    "speed": 0.97,
+    "source_in": 0.82,
+    "duration": 4.28,
+    "contact": 1.8,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.47,
+    "fade_out": 0.78,
+    "reverse": false,
+    "audible_from": 13.4397,
+    "audible_to": 17.8521
+  },
+  {
+    "second": 14.84,
+    "frame": 445,
+    "description": "Second patty lands",
+    "file": "cash register-584168.mp3",
+    "peak": 0.155,
+    "pan": 0.03,
+    "speed": 0.86,
+    "source_in": 4.302,
+    "duration": 0.31,
+    "contact": 4.371,
+    "low_high_hz": [
+      68,
+      1410
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 14.7598,
+    "audible_to": 15.1203
+  },
+  {
+    "second": 14.854,
+    "frame": 446,
+    "description": "Wrapper friction",
+    "file": "page turn-397549.mp3",
+    "peak": 0.0589,
+    "pan": 0.03,
+    "speed": 0.9546000000000001,
+    "source_in": 0.005,
+    "duration": 0.23,
+    "contact": 0.071,
+    "low_high_hz": [
+      510,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 14.7849,
+    "audible_to": 15.027
+  },
+  {
+    "second": 15.89,
+    "frame": 477,
+    "description": "Cheese sizzle",
+    "file": "grill sizzle-553454.mp3",
+    "peak": 0.062,
+    "pan": 0.15,
+    "speed": 0.85,
+    "source_in": 0.32,
+    "duration": 1.52,
+    "contact": 0.91,
+    "low_high_hz": [
+      295,
+      11000
+    ],
+    "fade_in": 0.33,
+    "fade_out": 0.44,
+    "reverse": false,
+    "audible_from": 15.1959,
+    "audible_to": 16.9841
+  },
+  {
+    "second": 15.906,
+    "frame": 477,
+    "description": "Cheese drapes over patty",
+    "file": "page turn-397549.mp3",
+    "peak": 0.07,
+    "pan": -0.071,
+    "speed": 0.74,
+    "source_in": 0.445,
+    "duration": 0.25,
+    "contact": 0.522,
+    "low_high_hz": [
+      175,
+      2300
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 15.8019,
+    "audible_to": 16.1398
+  },
+  {
+    "second": 17.04,
+    "frame": 511,
+    "description": "Bun settles",
+    "file": "cash register-584168.mp3",
+    "peak": 0.146,
+    "pan": 0.02,
+    "speed": 0.94,
+    "source_in": 4.302,
+    "duration": 0.31,
+    "contact": 4.371,
+    "low_high_hz": [
+      68,
+      1410
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 16.9666,
+    "audible_to": 17.2964
+  },
+  {
+    "second": 17.054,
+    "frame": 512,
+    "description": "Wrapper friction",
+    "file": "page turn-397549.mp3",
+    "peak": 0.055479999999999995,
+    "pan": 0.02,
+    "speed": 1.0434,
+    "source_in": 0.005,
+    "duration": 0.23,
+    "contact": 0.071,
+    "low_high_hz": [
+      510,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 16.9907,
+    "audible_to": 17.2119
+  },
+  {
+    "second": 18.676,
+    "frame": 560,
+    "description": "Paper price tag",
+    "file": "page turn-136778.mp3",
+    "peak": 0.093,
+    "pan": 0.17,
+    "speed": 1.65,
+    "source_in": 0.565,
+    "duration": 0.754,
+    "contact": 0.935,
+    "low_high_hz": [
+      235,
+      9130
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 18.4518,
+    "audible_to": 18.9087
+  },
+  {
+    "second": 18.75,
+    "frame": 562,
+    "description": "Price reveal",
+    "file": "snap.mp3",
+    "peak": 0.081,
+    "pan": 0.15,
+    "speed": 0.94,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 18.75,
+    "audible_to": 18.9577
+  },
+  {
+    "second": 18.803,
+    "frame": 564,
+    "description": "Coin tumble",
+    "file": "coin drop-324760.mp3",
+    "peak": 0.093,
+    "pan": 0.14,
+    "speed": 1.14,
+    "source_in": 0,
+    "duration": 0.73,
+    "contact": 0.012,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.13,
+    "reverse": false,
+    "audible_from": 18.7925,
+    "audible_to": 19.4328
+  },
+  {
+    "second": 20.515,
+    "frame": 615,
+    "description": "Whip to counter",
+    "file": "swipe.mp3",
+    "peak": 0.15867,
+    "pan": [
+      0.32,
+      -0.28
+    ],
+    "speed": 0.79,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 20.4884,
+    "audible_to": 20.9113
+  },
+  {
+    "second": 21.2,
+    "frame": 636,
+    "description": "Printer motor",
+    "file": "receipt printer-476011.mp3",
+    "peak": 0.144,
+    "pan": -0.04,
+    "speed": 0.92,
+    "source_in": 1.59,
+    "duration": 1.04,
+    "contact": 1.973,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 20.7837,
+    "audible_to": 21.9141
+  },
+  {
+    "second": 21.35,
+    "frame": 640,
+    "description": "Paper drawn through till",
+    "file": "receipt printer-316962.mp3",
+    "peak": 0.071,
+    "pan": -0.04,
+    "speed": 1.22,
+    "source_in": 0.09,
+    "duration": 0.68,
+    "contact": 0.306,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 21.173,
+    "audible_to": 21.7304
+  },
+  {
+    "second": 21.916,
+    "frame": 657,
+    "description": "Slip pulled off",
+    "file": "paper tear-140461.mp3",
+    "peak": 0.081,
+    "pan": -0.03,
+    "speed": 1.24,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.305,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 21.67,
+    "audible_to": 21.9655
+  },
+  {
+    "second": 22.073,
+    "frame": 662,
+    "description": "Receipt noticed",
+    "file": "focus.mp3",
+    "peak": 0.06,
+    "pan": 0.06,
+    "speed": 0.91,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 22.073,
+    "audible_to": 22.3349
+  },
+  {
+    "second": 23.63,
+    "frame": 709,
+    "description": "Receipt to ledger",
+    "file": "page turn-136778.mp3",
+    "peak": 0.114,
+    "pan": [
+      -0.16,
+      0.21
+    ],
+    "speed": 1.08,
+    "source_in": 0.565,
+    "duration": 0.754,
+    "contact": 0.935,
+    "low_high_hz": [
+      235,
+      9130
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 23.2874,
+    "audible_to": 23.9856
+  },
+  {
+    "second": 24.2,
+    "frame": 726,
+    "description": "Pencil on ledger",
+    "file": "page turn-136778.mp3",
+    "peak": 0.076,
+    "pan": [
+      -0.18,
+      0.09
+    ],
+    "speed": 0.7,
+    "source_in": 0.085,
+    "duration": 0.41,
+    "contact": 0.115,
+    "low_high_hz": [
+      780,
+      7200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 24.1571,
+    "audible_to": 24.7429
+  },
+  {
+    "second": 25.1,
+    "frame": 753,
+    "description": "Grow scale",
+    "file": "swipe.mp3",
+    "peak": 0.064,
+    "pan": [
+      -0.19,
+      0.16
+    ],
+    "speed": 0.69,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.026,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 25.0623,
+    "audible_to": 25.5465
+  },
+  {
+    "second": 26.29,
+    "frame": 789,
+    "description": "Price lands",
+    "file": "cash register-584168.mp3",
+    "peak": 0.068,
+    "pan": 0.06,
+    "speed": 1.0,
+    "source_in": 1.496,
+    "duration": 0.29,
+    "contact": 1.551,
+    "low_high_hz": [
+      90,
+      5400
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 26.235,
+    "audible_to": 26.525
+  },
+  {
+    "second": 26.29,
+    "frame": 789,
+    "description": "Amount",
+    "file": "progress-step.mp3",
+    "peak": 0.058,
+    "pan": 0.06,
+    "speed": 1.0,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 26.29,
+    "audible_to": 26.5426
+  },
+  {
+    "second": 27.24,
+    "frame": 817,
+    "description": "Price lands",
+    "file": "cash register-584168.mp3",
+    "peak": 0.068,
+    "pan": 0.16,
+    "speed": 1.09,
+    "source_in": 1.496,
+    "duration": 0.29,
+    "contact": 1.551,
+    "low_high_hz": [
+      90,
+      5400
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 27.1895,
+    "audible_to": 27.4556
+  },
+  {
+    "second": 27.24,
+    "frame": 817,
+    "description": "Amount",
+    "file": "progress-step.mp3",
+    "peak": 0.058,
+    "pan": 0.16,
+    "speed": 1.09,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 27.24,
+    "audible_to": 27.4718
+  },
+  {
+    "second": 28.242,
+    "frame": 847,
+    "description": "Question",
+    "file": "page turn-136778.mp3",
+    "peak": 0.117,
+    "pan": -0.12,
+    "speed": 1.48,
+    "source_in": 0.565,
+    "duration": 0.754,
+    "contact": 0.935,
+    "low_high_hz": [
+      235,
+      9130
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 27.992,
+    "audible_to": 28.5015
+  },
+  {
+    "second": 29.62,
+    "frame": 889,
+    "description": "Receipt fans open",
+    "file": "page turn-397549.mp3",
+    "peak": 0.11,
+    "pan": -0.19,
+    "speed": 1.17,
+    "source_in": 0.048,
+    "duration": 0.385,
+    "contact": 0.266,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 29.4337,
+    "audible_to": 29.7627
+  },
+  {
+    "second": 29.98,
+    "frame": 899,
+    "description": "Receipt fans open",
+    "file": "page turn-397549.mp3",
+    "peak": 0.11,
+    "pan": 0.0,
+    "speed": 1.29,
+    "source_in": 0.048,
+    "duration": 0.385,
+    "contact": 0.266,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 29.811,
+    "audible_to": 30.1095
+  },
+  {
+    "second": 30.32,
+    "frame": 910,
+    "description": "Receipt fans open",
+    "file": "page turn-397549.mp3",
+    "peak": 0.11,
+    "pan": 0.19,
+    "speed": 1.41,
+    "source_in": 0.048,
+    "duration": 0.385,
+    "contact": 0.266,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 30.1654,
+    "audible_to": 30.4385
+  },
+  {
+    "second": 31.879,
+    "frame": 956,
+    "description": "Return to scale",
+    "file": "swipe.mp3",
+    "peak": 0.12177,
+    "pan": [
+      0.13,
+      -0.22
+    ],
+    "speed": 0.82,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 31.8534,
+    "audible_to": 32.2608
+  },
+  {
+    "second": 33.25,
+    "frame": 998,
+    "description": "Pointer taps chart",
+    "file": "cash register-584168.mp3",
+    "peak": 0.07,
+    "pan": 0.09,
+    "speed": 1.32,
+    "source_in": 1.496,
+    "duration": 0.29,
+    "contact": 1.551,
+    "low_high_hz": [
+      90,
+      5400
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 33.2083,
+    "audible_to": 33.428
+  },
+  {
+    "second": 34.41,
+    "frame": 1032,
+    "description": "Dime contact",
+    "file": "coin drop-343462.mp3",
+    "peak": 0.083,
+    "pan": 0.024,
+    "speed": 1.16,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.026,
+    "reverse": false,
+    "audible_from": 34.3919,
+    "audible_to": 34.5336
+  },
+  {
+    "second": 35.05,
+    "frame": 1052,
+    "description": "Coin tumble",
+    "file": "coin drop-324760.mp3",
+    "peak": 0.119,
+    "pan": [
+      0.06,
+      0.24
+    ],
+    "speed": 0.94,
+    "source_in": 0,
+    "duration": 0.83,
+    "contact": 0.012,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.13,
+    "reverse": false,
+    "audible_from": 35.0372,
+    "audible_to": 35.9202
+  },
+  {
+    "second": 35.94,
+    "frame": 1078,
+    "description": "Pull back",
+    "file": "swipe.mp3",
+    "peak": 0.10209,
+    "pan": [
+      -0.046,
+      0.083
+    ],
+    "speed": 0.66,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 35.9082,
+    "audible_to": 36.4144
+  },
+  {
+    "second": 37.937,
+    "frame": 1138,
+    "description": "Fry carton",
+    "file": "page turn-136778.mp3",
+    "peak": 0.086,
+    "pan": -0.15,
+    "speed": 1.07,
+    "source_in": 0.569,
+    "duration": 0.264,
+    "contact": 0.734,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 37.7828,
+    "audible_to": 38.0295
+  },
+  {
+    "second": 38.109,
+    "frame": 1143,
+    "description": "Cup",
+    "file": "page turn-397549.mp3",
+    "peak": 0.089,
+    "pan": 0.19,
+    "speed": 1.27,
+    "source_in": 0.46,
+    "duration": 0.23,
+    "contact": 0.528,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 38.0555,
+    "audible_to": 38.2366
+  },
+  {
+    "second": 39.548,
+    "frame": 1186,
+    "description": "Turn page",
+    "file": "page turn-136778.mp3",
+    "peak": 0.141,
+    "pan": [
+      -0.31,
+      0.23
+    ],
+    "speed": 1.19,
+    "source_in": 0.565,
+    "duration": 0.754,
+    "contact": 0.935,
+    "low_high_hz": [
+      235,
+      9130
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 39.2371,
+    "audible_to": 39.8707
+  },
+  {
+    "second": 40.15,
+    "frame": 1204,
+    "description": "Photo pinned",
+    "file": "page turn-397549.mp3",
+    "peak": 0.12,
+    "pan": -0.21,
+    "speed": 0.91,
+    "source_in": 0.1,
+    "duration": 0.357,
+    "contact": 0.277,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 39.9555,
+    "audible_to": 40.3478
+  },
+  {
+    "second": 40.171,
+    "frame": 1205,
+    "description": "Binder clip",
+    "file": "cash register-584168.mp3",
+    "peak": 0.053,
+    "pan": -0.21,
+    "speed": 1.16,
+    "source_in": 1.496,
+    "duration": 0.29,
+    "contact": 1.551,
+    "low_high_hz": [
+      90,
+      5400
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 40.1236,
+    "audible_to": 40.3736
+  },
+  {
+    "second": 40.77,
+    "frame": 1223,
+    "description": "File tab",
+    "file": "page turn-136778.mp3",
+    "peak": 0.076,
+    "pan": 0.09,
+    "speed": 1.55,
+    "source_in": 0.565,
+    "duration": 0.754,
+    "contact": 0.935,
+    "low_high_hz": [
+      235,
+      9130
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 40.5313,
+    "audible_to": 41.0177
+  },
+  {
+    "second": 40.777,
+    "frame": 1223,
+    "description": "Tab fastens",
+    "file": "snap.mp3",
+    "peak": 0.085,
+    "pan": 0.09,
+    "speed": 0.94,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 40.777,
+    "audible_to": 40.9847
+  },
+  {
+    "second": 41.31,
+    "frame": 1239,
+    "description": "Gavel descends",
+    "file": "swipe.mp3",
+    "peak": 0.055349999999999996,
+    "pan": [
+      0.15,
+      -0.01
+    ],
+    "speed": 1.45,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 41.2955,
+    "audible_to": 41.5259
+  },
+  {
+    "second": 41.45,
+    "frame": 1244,
+    "description": "Gavel knock",
+    "file": "cash register-584168.mp3",
+    "peak": 0.191,
+    "pan": 0.036,
+    "speed": 0.76,
+    "source_in": 10.757,
+    "duration": 0.135,
+    "contact": 10.803,
+    "low_high_hz": [
+      85,
+      3700
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 41.3895,
+    "audible_to": 41.5671
+  },
+  {
+    "second": 41.455000000000005,
+    "frame": 1244,
+    "description": "Wooden resonance",
+    "file": "cash register-455397.mp3",
+    "peak": 0.10314000000000001,
+    "pan": 0.016,
+    "speed": 0.76,
+    "source_in": 6.46,
+    "duration": 0.145,
+    "contact": 6.509,
+    "low_high_hz": [
+      88,
+      2700
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 41.3905,
+    "audible_to": 41.5813
+  },
+  {
+    "second": 41.61,
+    "frame": 1248,
+    "description": "Gavel knock",
+    "file": "cash register-584168.mp3",
+    "peak": 0.068,
+    "pan": 0.036,
+    "speed": 0.92,
+    "source_in": 10.757,
+    "duration": 0.135,
+    "contact": 10.803,
+    "low_high_hz": [
+      85,
+      3700
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 41.56,
+    "audible_to": 41.7067
+  },
+  {
+    "second": 41.615,
+    "frame": 1248,
+    "description": "Wooden resonance",
+    "file": "cash register-455397.mp3",
+    "peak": 0.03672,
+    "pan": 0.016,
+    "speed": 0.92,
+    "source_in": 6.46,
+    "duration": 0.145,
+    "contact": 6.509,
+    "low_high_hz": [
+      88,
+      2700
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 41.5617,
+    "audible_to": 41.7194
+  },
+  {
+    "second": 42.873,
+    "frame": 1286,
+    "description": "Chapter card",
+    "file": "snap.mp3",
+    "peak": 0.072,
+    "pan": 0,
+    "speed": 0.75,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 42.873,
+    "audible_to": 43.1333
+  },
+  {
+    "second": 43.178,
+    "frame": 1295,
+    "description": "Hand lettering",
+    "file": "page turn-136778.mp3",
+    "peak": 0.039,
+    "pan": [
+      -0.08,
+      0.092
+    ],
+    "speed": 0.74,
+    "source_in": 0.137,
+    "duration": 0.589,
+    "contact": 0.18,
+    "low_high_hz": [
+      900,
+      8400
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 43.1199,
+    "audible_to": 43.9159
+  },
+  {
+    "second": 44.873,
+    "frame": 1346,
+    "description": "Re-enter scene",
+    "file": "swipe.mp3",
+    "peak": 0.09348,
+    "pan": [
+      0.14,
+      -0.12
+    ],
+    "speed": 0.84,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 44.848,
+    "audible_to": 45.2457
+  },
+  {
+    "second": 46.1,
+    "frame": 1383,
+    "description": "Choice laid out",
+    "file": "page turn-397549.mp3",
+    "peak": 0.081,
+    "pan": -0.156,
+    "speed": 1.14,
+    "source_in": 0.062,
+    "duration": 0.37,
+    "contact": 0.267,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 45.9202,
+    "audible_to": 46.2447
+  },
+  {
+    "second": 46.45,
+    "frame": 1394,
+    "description": "Choice laid out",
+    "file": "page turn-397549.mp3",
+    "peak": 0.081,
+    "pan": 0.156,
+    "speed": 1.3099999999999998,
+    "source_in": 0.062,
+    "duration": 0.37,
+    "contact": 0.267,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 46.2935,
+    "audible_to": 46.576
+  },
+  {
+    "second": 47.672,
+    "frame": 1430,
+    "description": "Into memory",
+    "file": "swipe.mp3",
+    "peak": 0.13899,
+    "pan": [
+      0.22,
+      -0.21
+    ],
+    "speed": 0.66,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 47.6402,
+    "audible_to": 48.1464
+  },
+  {
+    "second": 48.769,
+    "frame": 1463,
+    "description": "Clock",
+    "file": "double-click.mp3",
+    "peak": 0.048,
+    "pan": 0.066,
+    "speed": 0.91,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 48.769,
+    "audible_to": 49.0515
+  },
+  {
+    "second": 49.055,
+    "frame": 1472,
+    "description": "Clock",
+    "file": "double-click.mp3",
+    "peak": 0.048,
+    "pan": 0.066,
+    "speed": 0.9710000000000001,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 49.055,
+    "audible_to": 49.32
+  },
+  {
+    "second": 49.341,
+    "frame": 1480,
+    "description": "Clock",
+    "file": "double-click.mp3",
+    "peak": 0.048,
+    "pan": 0.066,
+    "speed": 1.032,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 49.341,
+    "audible_to": 49.5905
+  },
+  {
+    "second": 51.06,
+    "frame": 1532,
+    "description": "Passing engine",
+    "file": "car pass-171447.mp3",
+    "peak": 0.127,
+    "pan": [
+      -0.28,
+      0.17
+    ],
+    "speed": 0.8,
+    "source_in": 0.261,
+    "duration": 3.14,
+    "contact": 1.55,
+    "low_high_hz": [
+      62,
+      4900
+    ],
+    "fade_in": 0.17,
+    "fade_out": 0.27,
+    "reverse": false,
+    "audible_from": 49.4487,
+    "audible_to": 53.3738
+  },
+  {
+    "second": 51.2,
+    "frame": 1536,
+    "description": "Thought bubble",
+    "file": "select.mp3",
+    "peak": 0.08,
+    "pan": 0.17,
+    "speed": 1.16,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.068,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 51.1414,
+    "audible_to": 51.3945
+  },
+  {
+    "second": 52.32,
+    "frame": 1570,
+    "description": "Fridge closes",
+    "file": "cash register-584168.mp3",
+    "peak": 0.097,
+    "pan": 0.216,
+    "speed": 0.71,
+    "source_in": 4.304,
+    "duration": 0.283,
+    "contact": 4.371,
+    "low_high_hz": [
+      105,
+      1650
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 52.2256,
+    "audible_to": 52.6242
+  },
+  {
+    "second": 53.798,
+    "frame": 1614,
+    "description": "Pan to offer",
+    "file": "swipe.mp3",
+    "peak": 0.14268,
+    "pan": [
+      0.27,
+      -0.21
+    ],
+    "speed": 0.78,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0.021,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 53.7711,
+    "audible_to": 54.1994
+  },
+  {
+    "second": 54.48,
+    "frame": 1634,
+    "description": "Sign raised",
+    "file": "page turn-397549.mp3",
+    "peak": 0.085,
+    "pan": 0.224,
+    "speed": 1.13,
+    "source_in": 0.08,
+    "duration": 0.36,
+    "contact": 0.27,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 54.3119,
+    "audible_to": 54.6305
+  },
+  {
+    "second": 54.58,
+    "frame": 1637,
+    "description": "Sign catches",
+    "file": "cash register-584168.mp3",
+    "peak": 0.061,
+    "pan": 0.22,
+    "speed": 0.88,
+    "source_in": 1.496,
+    "duration": 0.29,
+    "contact": 1.551,
+    "low_high_hz": [
+      90,
+      5400
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 54.5175,
+    "audible_to": 54.8471
+  },
+  {
+    "second": 55.1,
+    "frame": 1653,
+    "description": "Burger on sign",
+    "file": "cash register-584168.mp3",
+    "peak": 0.096,
+    "pan": 0.18,
+    "speed": 0.94,
+    "source_in": 4.302,
+    "duration": 0.31,
+    "contact": 4.371,
+    "low_high_hz": [
+      68,
+      1410
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 55.0266,
+    "audible_to": 55.3564
+  },
+  {
+    "second": 55.114000000000004,
+    "frame": 1653,
+    "description": "Wrapper friction",
+    "file": "page turn-397549.mp3",
+    "peak": 0.03648,
+    "pan": 0.18,
+    "speed": 1.0434,
+    "source_in": 0.005,
+    "duration": 0.23,
+    "contact": 0.071,
+    "low_high_hz": [
+      510,
+      4200
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 55.0508,
+    "audible_to": 55.2719
+  },
+  {
+    "second": 56.62,
+    "frame": 1699,
+    "description": "Price",
+    "file": "snap.mp3",
+    "peak": 0.073,
+    "pan": 0.15,
+    "speed": 1.13,
+    "source_in": 0,
+    "duration": 12,
+    "contact": 0,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.033,
+    "reverse": false,
+    "audible_from": 56.62,
+    "audible_to": 56.7928
+  },
+  {
+    "second": 56.66,
+    "frame": 1700,
+    "description": "Coin tumble",
+    "file": "coin drop-324760.mp3",
+    "peak": 0.092,
+    "pan": 0.18,
+    "speed": 1.16,
+    "source_in": 0,
+    "duration": 0.69,
+    "contact": 0.012,
+    "low_high_hz": [
+      80,
+      15600
+    ],
+    "fade_in": 0.0015,
+    "fade_out": 0.13,
+    "reverse": false,
+    "audible_from": 56.6496,
+    "audible_to": 57.2445
+  },
+  {
+    "second": 58.57,
+    "frame": 1757,
+    "description": "Passing engine",
+    "file": "car pass-171447.mp3",
+    "peak": 0.138,
+    "pan": [
+      -0.29,
+      0.41
+    ],
+    "speed": 1.2,
+    "source_in": 0.19,
+    "duration": 3.75,
+    "contact": 1.55,
+    "low_high_hz": [
+      62,
+      4900
+    ],
+    "fade_in": 0.17,
+    "fade_out": 0.27,
+    "reverse": false,
+    "audible_from": 57.4367,
+    "audible_to": 60.0
+  }
+]

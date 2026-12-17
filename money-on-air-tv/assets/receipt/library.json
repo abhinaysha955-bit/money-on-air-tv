@@ -1,0 +1,286 @@
+{
+ "beats": {
+  "hook": 3.02,
+  "p_year": 4.22,
+  "p_offer": 7.48,
+  "p_free": 9.04,
+  "ph_ring": 9.96,
+  "ph_race": 11.08,
+  "ph_love": 12.14,
+  "lf_free": 13.02,
+  "lf_coupon": 14.1,
+  "lf_pour": 15.26,
+  "db_bill": 17.48,
+  "db_driver": 19.24,
+  "db_carry": 19.82,
+  "sk_late": 22.4,
+  "sk_who": 22.84,
+  "rs_store": 24.58,
+  "rs_go": 25.76,
+  "rs_beat": 27.28,
+  "rs_clock": 27.6,
+  "rl_red": 28.52,
+  "rl_decide": 29.1,
+  "cr_run": 32.9,
+  "cr_hit": 35.08,
+  "cr_name": 35.3,
+  "vd_year": 36.96,
+  "vd_jury": 38.92,
+  "vd_pay": 40.6,
+  "vd_sum": 41.16,
+  "st_receipt": 44.22,
+  "st_stamp": 45.42,
+  "dp_week": 46.48,
+  "dp_end": 47.82,
+  "dp_reckless": 51.64,
+  "wl_pizza": 53.0,
+  "wl_lost": 53.64,
+  "cl_promise": 54.84,
+  "cl_paid": 56.72
+ },
+ "protected": [
+  [
+   45.2,
+   45.66
+  ],
+  [
+   40.95,
+   41.35
+  ]
+ ],
+ "actions": {
+  "open_clock": {
+   "draw": "openClock",
+   "range": [
+    0,
+    3.942
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "hook": 3.02
+   }
+  },
+  "promise": {
+   "draw": "promise",
+   "range": [
+    3.942,
+    9.574
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "p_year": 4.22,
+    "p_offer": 7.48,
+    "p_free": 9.04
+   }
+  },
+  "phone_rush": {
+   "draw": "phoneRush",
+   "range": [
+    9.574,
+    12.779
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "ph_ring": 9.96,
+    "ph_race": 11.08,
+    "ph_love": 12.14
+   }
+  },
+  "late_free": {
+   "draw": "lateFree",
+   "range": [
+    12.779,
+    16.092
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "lf_free": 13.02,
+    "lf_coupon": 14.1,
+    "lf_pour": 15.26
+   }
+  },
+  "driver_bet": {
+   "draw": "driverBet",
+   "range": [
+    16.092,
+    20.66
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "db_bill": 17.48,
+    "db_driver": 19.24,
+    "db_carry": 19.82
+   }
+  },
+  "skeptic": {
+   "draw": "skeptic",
+   "range": [
+    20.66,
+    24.19
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "flash",
+    0.25
+   ],
+   "markers": {
+    "sk_late": 22.4,
+    "sk_who": 22.84
+   }
+  },
+  "race_start": {
+   "draw": "raceStart",
+   "range": [
+    24.19,
+    28.188
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "whip",
+    0.36
+   ],
+   "markers": {
+    "rs_store": 24.58,
+    "rs_go": 25.76,
+    "rs_beat": 27.28,
+    "rs_clock": 27.6
+   }
+  },
+  "red_light": {
+   "draw": "redLight",
+   "range": [
+    28.188,
+    30.245
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "rl_red": 28.52,
+    "rl_decide": 29.1
+   }
+  },
+  "crash": {
+   "draw": "crash",
+   "range": [
+    30.245,
+    36.343
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "cr_run": 32.9,
+    "cr_hit": 35.08,
+    "cr_name": 35.3
+   }
+  },
+  "verdict": {
+   "draw": "verdict",
+   "range": [
+    36.343,
+    43.369
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "flash",
+    0.25
+   ],
+   "markers": {
+    "vd_year": 36.96,
+    "vd_jury": 38.92,
+    "vd_pay": 40.6,
+    "vd_sum": 41.16
+   }
+  },
+  "receipt_stamp": {
+   "draw": "receiptStamp",
+   "range": [
+    43.369,
+    46.217
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "st_receipt": 44.22,
+    "st_stamp": 45.42
+   }
+  },
+  "dropped": {
+   "draw": "dropped",
+   "range": [
+    46.217,
+    52.378
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "dp_week": 46.48,
+    "dp_end": 47.82,
+    "dp_reckless": 51.64
+   }
+  },
+  "whats_left": {
+   "draw": "whatsLeft",
+   "range": [
+    52.378,
+    54.604
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "wl_pizza": 53.0,
+    "wl_lost": 53.64
+   }
+  },
+  "closing": {
+   "draw": "closing",
+   "range": [
+    54.604,
+    59.0
+   ],
+   "lead": 0.0712,
+   "entry": [
+    "cut",
+    0
+   ],
+   "markers": {
+    "cl_promise": 54.84,
+    "cl_paid": 56.72
+   }
+  }
+ }
+}
